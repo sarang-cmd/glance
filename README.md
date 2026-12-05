@@ -74,3 +74,7 @@ Ideas and issues are welcome, especially from anyone who has built Windows widge
 ## License
 
 [MIT](LICENSE)
+
+## Building it
+
+Glance is built in phases, function first and design second. The agent contract is in [AGENTS.md](AGENTS.md), the build pipeline is in [docs/agent/PIPELINE.md](docs/agent/PIPELINE.md), and the machine setup checklist is in [docs/agent/SETUP.md](docs/agent/SETUP.md).
